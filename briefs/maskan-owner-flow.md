@@ -1,5 +1,7 @@
 # Brief: Maskan owner flow (synthetic data)
 
+**This is a verification run after fixes.** Budget is tight: spend at most a third of your actions on steps 1–2 (sample plot button, answer 3 questions, then jump with the step numbers at the top). Spend the rest on steps 3–6, which were barely tested last time.
+
 You are testing a bilingual (Arabic/English) prototype that helps a Qatar villa owner make design decisions. All plot data is fictitious. Play your persona and go through these six steps from the tabs at the top:
 
 1. **Plot**: use the sample plot button (PIN 99000001) or type the PIN in Arabic digits ٩٩٠٠٠٠٠١. Check the area, edges and neighbours. Mark the entrance on the boundary. Confirm the plot.
